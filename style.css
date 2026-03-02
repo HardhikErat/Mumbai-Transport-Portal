@@ -1,0 +1,152 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #e3e6f0, #f4f6fb);
+  color: #333;
+  margin: 0;
+}
+
+h1 {
+  background: linear-gradient(90deg, #3f425a, #5a5f7a);
+  color: white;
+  padding: 18px 30px;
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.5px;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.section {
+  background: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border-left: 6px solid #3f425a;
+  transition: transform 0.2s ease;
+}
+
+.section:hover {
+  transform: translateY(-3px);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #3f425a;
+  margin-bottom: 15px;
+}
+
+form label {
+  font-size: 13px;
+  font-weight: bold;
+}
+
+input,
+select {
+  width: 250px;
+  padding: 8px;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #3f425a;
+  box-shadow: 0 0 5px rgba(63, 66, 90, 0.3);
+  outline: none;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s ease;
+}
+
+#transportForm button {
+  background: linear-gradient(90deg, #4e73df, #224abe);
+}
+
+#transportForm button:hover {
+  background: linear-gradient(90deg, #224abe, #1a3a8f);
+}
+
+.section:nth-child(2) button {
+  background: linear-gradient(90deg, #1cc88a, #17a673);
+}
+
+.section:nth-child(2) button:hover {
+  background: linear-gradient(90deg, #17a673, #13855c);
+}
+
+.section:nth-child(5) button {
+  background: linear-gradient(90deg, #e74a3b, #be2617);
+}
+
+.section:nth-child(5) button:hover {
+  background: linear-gradient(90deg, #be2617, #8f1b11);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  background: linear-gradient(90deg, #3f425a, #5a5f7a);
+  color: white;
+  padding: 10px;
+  font-size: 13px;
+  text-align: left;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fc;
+}
+
+tr:hover {
+  background-color: #e2e6f5;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+ul li {
+  color: #3f425a;
+}
+
+.error {
+  color: #e74a3b;
+  font-size: 11px;
+}
+
+input.errorBorder,
+select.errorBorder {
+  border: 2px solid #e74a3b;
+}
+
+input.successBorder,
+select.successBorder {
+  border: 2px solid #1cc88a;
+}

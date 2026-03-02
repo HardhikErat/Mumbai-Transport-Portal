@@ -1,0 +1,88 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Mumbai Transport Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Mumbai Transport Portal</h1>
+
+    <div class="container">
+      <div class="section">
+        <h2>User Registration</h2>
+
+        <form id="transportForm">
+          <label>Full Name:</label><br />
+          <input type="text" id="name" />
+          <small class="error" id="nameError"></small><br />
+
+          <label>Email:</label><br />
+          <input type="text" id="email" />
+          <small class="error" id="emailError"></small><br />
+
+          <label>Select Route:</label><br />
+          <select id="route">
+            <option value="">Select</option>
+            <option value="101">101 - CST to Dadar</option>
+            <option value="102">102 - Andheri to Bandra</option>
+            <option value="103">103 - Borivali to Thane</option>
+            <option value="104">104 - Kurla to Powai</option>
+            <option value="105">105 - Colaba to Navi Mumbai</option>
+          </select>
+          <small class="error" id="routeError"></small><br />
+
+          <label>Password:</label><br />
+          <input type="password" id="password" />
+          <small class="error" id="passwordError"></small><br />
+
+          <label>Confirm Password:</label><br />
+          <input type="password" id="confirmPassword" />
+          <small class="error" id="confirmPasswordError"></small><br />
+
+          <button type="submit">Register</button>
+        </form>
+      </div>
+
+      <div class="section">
+        <h2>Route Details</h2>
+
+        <input
+          type="text"
+          id="routeNumber"
+          placeholder="Enter route number (101-105)"
+        />
+        <button onclick="showRoute()">Show Route</button>
+
+        <p id="routeResult"></p>
+      </div>
+
+      <div class="section">
+        <h2>Stop Sequence</h2>
+
+        <ul id="stopList"></ul>
+      </div>
+
+      <div class="section">
+        <h2>Bus Schedule</h2>
+
+        <table id="scheduleTable">
+          <tr>
+            <th>Route</th>
+            <th>Departure</th>
+            <th>Arrival</th>
+          </tr>
+        </table>
+      </div>
+
+      <div class="section">
+        <h2>Delay Notification</h2>
+
+        <button onclick="showDelay()">Check Delay</button>
+        <p id="delayMessage"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
